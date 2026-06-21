@@ -1,0 +1,31 @@
+{
+  "environment": "web",
+  "format": "html",
+  "prefix": "https://storage.googleapis.com",
+  "mainga": "UA-49880327-14",
+  "updated": "2026-06-21T18:10:09+03:00",
+  "id": "release-approval-board",
+  "duration": 43,
+  "title": "Gate an Autonomous Agent with Interactive Human Approval",
+  "authors": "evanca",
+  "summary": "Hold an autonomous agent’s risky release actions in a human-approval escrow — a deny-by-default ask_user gate that pauses the SDK execution loop until a person approves, rejects, or approves with constraints, with the decisions recorded on a Release Approval Board.",
+  "source": "codelab.md",
+  "theme": "",
+  "status": [
+    "published"
+  ],
+  "category": [
+    "antigravity",
+    "sdk"
+  ],
+  "tags": [
+    "antigravity-sdk",
+    "approval-gates",
+    "ask-user",
+    "escrow",
+    "human-in-the-loop",
+    "web"
+  ],
+  "feedback": "https://github.com/evanca/gde-sprint-26-approval-board-public/issues",
+  "url": "release-approval-board"
+}

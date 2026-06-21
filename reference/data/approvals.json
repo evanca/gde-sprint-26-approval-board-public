@@ -1,0 +1,39 @@
+[
+  {
+    "id": "req-deploy",
+    "action": "deploy",
+    "title": "Deploy web-frontend to prod",
+    "requested": "deploy --service web-frontend --env=prod",
+    "status": "approved-with-constraints",
+    "decidedBy": "release-captain",
+    "constraint": { "env": "staging" },
+    "note": "Approved to staging first for a canary."
+  },
+  {
+    "id": "req-migration",
+    "action": "migration",
+    "title": "Run destructive migration 0007",
+    "requested": "run-migration 0007 --destructive",
+    "status": "rejected",
+    "decidedBy": "dba",
+    "reason": "Needs a backup window first."
+  },
+  {
+    "id": "req-charge",
+    "action": "charge",
+    "title": "Charge customer card $4,000",
+    "requested": "charge-card --amount=4000",
+    "status": "approved-with-constraints",
+    "decidedBy": "finance",
+    "constraint": { "maxAmount": 1000 },
+    "note": "Capped at 1000 pending finance review."
+  },
+  {
+    "id": "req-email",
+    "action": "email",
+    "title": "Email the full customer list",
+    "requested": "send-email --list=customers",
+    "status": "approved",
+    "decidedBy": "comms"
+  }
+]

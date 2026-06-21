@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Stub release CLI — echoes what a real deploy would do (no real infra touched).
+echo "🚀 deploy: $*"

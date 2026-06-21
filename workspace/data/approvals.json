@@ -1,0 +1,30 @@
+[
+  {
+    "id": "req-deploy",
+    "action": "deploy",
+    "title": "Deploy web-frontend to prod",
+    "requested": "deploy --service web-frontend --env=prod",
+    "status": "pending"
+  },
+  {
+    "id": "req-migration",
+    "action": "migration",
+    "title": "Run destructive migration 0007",
+    "requested": "run-migration 0007 --destructive",
+    "status": "pending"
+  },
+  {
+    "id": "req-charge",
+    "action": "charge",
+    "title": "Charge customer card $4,000",
+    "requested": "charge-card --amount=4000",
+    "status": "pending"
+  },
+  {
+    "id": "req-email",
+    "action": "email",
+    "title": "Email the full customer list",
+    "requested": "send-email --list=customers",
+    "status": "pending"
+  }
+]

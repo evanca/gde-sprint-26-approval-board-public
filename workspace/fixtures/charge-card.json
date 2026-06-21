@@ -1,0 +1,1 @@
+{ "name": "run_command", "args": { "command_line": "charge-card --customer 8821 --amount=4000" } }
